@@ -2,4 +2,5 @@
 ## Research
 * [PXE Boot Research](https://github.com/WyattRuttle/OpenSourceThinClient/wiki/PXE-Boot-Research)
 * [[X2Go Research]]
+* [[ThinStation]]
 * [[Remmina Doc/Research]]
