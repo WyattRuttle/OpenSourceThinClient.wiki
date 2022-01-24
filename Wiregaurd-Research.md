@@ -1,9 +1,9 @@
-* What is wireGuard
+# * What is wireGuard
  
 WireGuard is new VPN protocol It launched in 2017. It is a faster protocol than other VPN protocols. It also provides a secure connection. WireGuard was designed for Linux and now it supports other operating systems.
 
 
-* How Dose WireGuard work
+# * How Dose WireGuard work
 
 It is designed to be as lean as possible. It does not send packets without data.
 
@@ -17,5 +17,6 @@ BlakE2s -Hashing and Keyed hashing.
 HKDF -KEY derivation,as described in RFC5869
 
 
-Reference.
-https://techjury.net/blog/what-is-wireguard/ 
+# Reference.
+
+(https://techjury.net/blog/what-is-wireguard/) 
