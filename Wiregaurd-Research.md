@@ -24,4 +24,4 @@ WireGuard uses a range of permanent encryption alternatives.
 
 # Reference.
 
-(https://techjury.net/blog/what-is-wireguard/) 
+https://techjury.net/blog/what-is-wireguard/
