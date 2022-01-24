@@ -4,4 +4,4 @@
 * [[X2Go Research]]
 * [[ThinStation]]
 * [[Remmina Doc/Research]]
-* [[Wiregaurd]]
+* [[Wiregaurd Research]]
