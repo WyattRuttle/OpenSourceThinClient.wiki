@@ -15,6 +15,12 @@
 ### What is PXE boot used for?
 * PXE boot can be used to deploy an image over a network to many hosts quite easily
 * Diskless thin client computers can load an OS each boot. A diskless thin client does not have local storage and rather uses the PXE boot image to boot each time. (this is similar to the goal of this project)
+### PXE boot setup requirement
+* An ISO of the OS you would like to boot over the network
+* A machine to run as the PXE boot server, this stores the images
+* Useful links for PXE boot setup
+  * https://www.howtoforge.com/ubuntu_pxe_install_server
+  * https://www.vercot.com/~serva/default.html
 ### Sources
 https://www.techtarget.com/searchnetworking/definition/Preboot-Execution-Environment
 https://www.manageengine.com/products/os-deployer/pxe-preboot-execution-environment.html
