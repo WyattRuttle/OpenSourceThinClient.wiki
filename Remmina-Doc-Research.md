@@ -35,5 +35,7 @@ These profiles have 12 fields
 
 `quality` : quality of transmission, better==slower
 
-`Keyboard mapping` 
+`Keyboard mapping` : uncertain
+
+
 
