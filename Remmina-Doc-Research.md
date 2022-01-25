@@ -12,6 +12,7 @@ For RDP, SSH, VNC, and NX, you can simply select the protocol you want to use, e
 Additionally you can create profiles to connect to
 
 These profiles have 12 fields
+
 `Name` : just a profile name
 
 `Group` : group name
