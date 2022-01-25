@@ -7,6 +7,8 @@ Before using target machines must have remote connections enabled and SSH servic
 
 For RDP, SSH, VNC, and NX, you can simply select the protocol you want to use, enter the server name and click quick connect.
 
+### profile
+
 Additionally you can create profiles to connect to
 
 These profiles have 12 fields
