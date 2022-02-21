@@ -6,5 +6,7 @@
 * [[Remmina Doc/Research]]
 * [[Wiregaurd Research]]
 * [[YAD Research]]
+* [[YAD Install and setup]]
+* [[OpenVPN]]
 ## Tools and Testing
 * [[VMs]]
