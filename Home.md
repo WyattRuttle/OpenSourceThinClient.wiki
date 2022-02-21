@@ -8,5 +8,6 @@
 * [[YAD Research]]
 * [[YAD Install and setup]]
 * [[OpenVPN]]
+* [[Ubuntu Kiosk]]
 ## Tools and Testing
 * [[VMs]]
