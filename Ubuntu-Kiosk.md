@@ -22,7 +22,7 @@ greeter-session=unity-greeter`
 autologin-user=kiosk`
 4. Setup script that will run on Boot
 `sudo mkdir /home/kiosk/.config/autostart && sudo nano /home/kiosk/.config/autostart/kiosk.desktop`
-[Script](https://obrienlabs.net/setup-kiosk-ubuntu-chromium/)
+> [Script](https://obrienlabs.net/setup-kiosk-ubuntu-chromium/)
 
 
 
