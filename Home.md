@@ -9,5 +9,6 @@
 * [[YAD Install and setup]]
 * [[OpenVPN]]
 * [[Ubuntu Kiosk]]
+* [[Live Boot USB
 ## Tools and Testing
 * [[VMs]]
