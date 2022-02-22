@@ -17,7 +17,9 @@ autologin-user-timeout=0
 user-session=ubuntu
 greeter-session=unity-greeter`
 
-> `sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
+* Run `sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
+> `[SeatDefaults]
+autologin-user=kiosk`
 
 
 
