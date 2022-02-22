@@ -20,6 +20,9 @@ greeter-session=unity-greeter`
 * Run `sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
 > `[SeatDefaults]
 autologin-user=kiosk`
+4. Setup script that will run on Boot
+`sudo mkdir /home/kiosk/.config/autostart && sudo nano /home/kiosk/.config/autostart/kiosk.desktop`
+[Script](https://obrienlabs.net/setup-kiosk-ubuntu-chromium/)
 
 
 
