@@ -23,6 +23,7 @@ autologin-user=kiosk`
 4. Setup script that will run on Boot
 `sudo mkdir /home/kiosk/.config/autostart && sudo nano /home/kiosk/.config/autostart/kiosk.desktop`
 > [Script](https://obrienlabs.net/setup-kiosk-ubuntu-chromium/)
+Make the script executable: `chmod +x kiosk.sh`
 
 
 
