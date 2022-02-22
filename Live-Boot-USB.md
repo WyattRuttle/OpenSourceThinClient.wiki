@@ -10,3 +10,4 @@ A bootable USB with persistent storage will be the vector for creating our thin 
 * boot from USB via BIOS
 
 
+
