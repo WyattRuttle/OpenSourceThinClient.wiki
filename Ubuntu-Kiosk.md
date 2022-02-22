@@ -11,7 +11,7 @@ For this project we are considering using Ubuntu kiosk in combination with a liv
 * WireGuard
 3. Setup Auto Login
 * Edit lightdm.conf `sudo nano /etc/lightdm/lightdm.conf`
-`[SeatDefaults]
+> `[SeatDefaults]
 autologin-user=kiosk
 autologin-user-timeout=0
 user-session=ubuntu
