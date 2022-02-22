@@ -10,14 +10,14 @@ For this project we are considering using Ubuntu kiosk in combination with a liv
 * X2Go
 * WireGuard
 3. Setup Auto Login
-* Edit lightdm.conf `sudo nano /etc/lightdm/lightdm.conf` with
+* Edit lightdm.conf `sudo nano /etc/lightdm/lightdm.conf`
 > `[SeatDefaults]
 autologin-user=kiosk
 autologin-user-timeout=0
 user-session=ubuntu
 greeter-session=unity-greeter`
 
-`sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
+> `sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
 
 
 
