@@ -6,5 +6,6 @@ A bootable USB with persistent storage will be the vector for creating our thin 
 * Install and open [Rufus](https://github.com/pbatard/rufus)
 * select the Ubuntu ISO file
 * Write the ISO
+* * Change settings so that "Persistent partition size" is at least 6 GBs
 
 
