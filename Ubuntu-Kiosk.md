@@ -26,7 +26,7 @@ autologin-user=kiosk`
 > * [Script Option 2]()
 
 * Make the script executable: `chmod +x kiosk.sh`
-5. Remove Cursor to clean up menu
+5. Remove Cursor to clean up menu (We are not 100% on doing this)
   * An optional step of this process is to download "Unclutter" which would remove the cursor from the screen. Since our project is to create a menu this could clean up the look of our OS.
 
 
