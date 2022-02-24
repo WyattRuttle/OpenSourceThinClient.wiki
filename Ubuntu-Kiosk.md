@@ -33,7 +33,7 @@ ExecStart=/usr/bin/mainmenu.sh start
 WantedBy=multi-user.target
 ```
 
-* Make the script executable: `chmod +x kiosk.sh`
+* Make the menu script executable: `chmod +x mainmenu.sh`
 5. Remove Cursor to clean up menu (We are not 100% on doing this)
   * An optional step of this process is to download "Unclutter" which would remove the cursor from the screen. Since our project is to create a menu this could clean up the look of our OS.
 
