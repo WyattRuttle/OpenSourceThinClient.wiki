@@ -20,10 +20,19 @@ greeter-session=unity-greeter`
 * Run `sudo mkdir /etc/lightdm/lightdm.conf.d && sudo nano /etc/lightdm/lightdm.conf.d/50-myconfig.conf`
 > `[SeatDefaults]
 autologin-user=kiosk`
-4. Setup script that will run on Boot
-`sudo mkdir /home/kiosk/.config/autostart && sudo nano /home/kiosk/.config/autostart/kiosk.desktop`
-> * [Script Option 1]()
-> * [Script Option 2]()
+4. Set menu to run on boot
+*  make systemd unit file with .service extension in /etc/systemd/system
+> `sudo nano /etc/systemd/system/kiosk.service`
+Contents of File:
+> `
+[Unit]
+Description=Make Kiosk Script Run On Boot
+
+[Service]
+ExecStart=/usr/bin/kiosk.sh start
+
+[Install]
+WantedBy=multi-user.target`
 
 * Make the script executable: `chmod +x kiosk.sh`
 5. Remove Cursor to clean up menu (We are not 100% on doing this)
