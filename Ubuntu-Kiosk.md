@@ -23,7 +23,7 @@ autologin-user=kiosk`
 4. Set menu to run on boot
 *  make systemd unit file with .service extension in /etc/systemd/system
 > `sudo nano /etc/systemd/system/kiosk.service`
-Contents of File:
+* Contents of File:
 > `
 [Unit]
 Description=Make Kiosk Script Run On Boot
