@@ -26,7 +26,6 @@ autologin-user=kiosk`
 * Contents of File:
 > `[Unit]`
 > `Description=Make Kiosk Script Run On Boot`
-
 > `[Service]`
 > `ExecStart=/usr/bin/kiosk.sh start`
 
