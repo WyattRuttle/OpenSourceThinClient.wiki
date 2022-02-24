@@ -24,13 +24,14 @@ autologin-user=kiosk`
 *  make systemd unit file with .service extension in /etc/systemd/system
 > `sudo nano /etc/systemd/system/kiosk.service`
 * Contents of File:
-> `[Unit]`
-> `Description=Make Kiosk Script Run On Boot`
-> `[Service]`
-> `ExecStart=/usr/bin/kiosk.sh start`
-
-`[Install]`
-`WantedBy=multi-user.target`
+```
+[Unit]
+Description=Make Kiosk Script Run On Boot
+[Service]
+ExecStart=/usr/bin/kiosk.sh start
+[Install]
+WantedBy=multi-user.target
+```
 
 * Make the script executable: `chmod +x kiosk.sh`
 5. Remove Cursor to clean up menu (We are not 100% on doing this)
