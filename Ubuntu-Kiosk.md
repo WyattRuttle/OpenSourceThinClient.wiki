@@ -28,7 +28,7 @@ autologin-user=kiosk`
 [Unit]
 Description=Make Kiosk Script Run On Boot
 [Service]
-ExecStart=/usr/bin/kiosk.sh start
+ExecStart=/usr/bin/mainmenu.sh start
 [Install]
 WantedBy=multi-user.target
 ```
