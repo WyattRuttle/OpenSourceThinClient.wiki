@@ -25,3 +25,6 @@ OpenVPN is Full-featured SSL VPN which implements OSI layer 2 or 3 secure networ
 # How to install OpenVPN?
 
 [For Windows](https://openvpn.net/community-downloads/)
+
+
+[For Debian](https://openvpn.net/community-resources/sig/)
