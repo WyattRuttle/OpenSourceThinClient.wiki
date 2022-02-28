@@ -50,5 +50,10 @@ Upgrade
 `rpm -Uvh openvpn-[details].rpm`
 
 
+# How To?
+
+https://openvpn.net/community-resources/how-to/
+
+
 
 
