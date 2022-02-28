@@ -10,6 +10,6 @@
 * [[Ubuntu Kiosk]]
 * [[Live Boot USB]]
 * [[Xubuntu core]]
-* [[ Create ISO Image ]]
+* [[ Create ISO Image Research ]]
 ## Tools and Testing
 * [[VMs]]
