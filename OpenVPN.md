@@ -1,15 +1,17 @@
 
+# What is OpenVPN?
+
 OpenVPN is Full-featured SSL VPN which implements OSI layer 2 or 3 secure network extension using the industry standard SSL/TLS protocol.
 
 
- **The OpenVPN Advantages.**
+#  **The OpenVPN Advantages.**
 
 1-Easy Setup.
 
 2- No X509 PKI to maintain.
 
 
-**The OpenVPN Disadvantage.**
+# **The OpenVPN Disadvantage.**
 
 1- Limited scalability (one client, one server) 
 
