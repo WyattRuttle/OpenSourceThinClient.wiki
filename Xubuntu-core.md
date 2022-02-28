@@ -1,0 +1,1 @@
+Xubuntu is a flavor of Ubuntu known for being lightweight and fast. Xubuntu core is another version of Xubuntu that's had much of it stripped away to make the system as light as possible.
