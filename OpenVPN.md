@@ -35,8 +35,20 @@ Direct URL
 For Linux distribution (Using RPM package).
 
 
-# Setup
+# Install and Setup.
 
 * First Build binary RPM file
 
 `rpmbuild -tb openvpn-[version].tar.gz`
+
+* Once i have the rpm file, i can install with usual or upgrade.
+
+`rpm -ivh openvpn-[details].rpm`
+
+Upgrade
+
+`rpm -Uvh openvpn-[details].rpm`
+
+
+
+
