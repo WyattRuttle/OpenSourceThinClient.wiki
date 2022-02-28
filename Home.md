@@ -9,5 +9,6 @@
 * [[OpenVPN]]
 * [[Ubuntu Kiosk]]
 * [[Live Boot USB]]
+* [[Xubuntu core]]
 ## Tools and Testing
 * [[VMs]]
