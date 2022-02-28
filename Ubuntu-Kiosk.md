@@ -6,8 +6,10 @@ For this project we are considering using Ubuntu kiosk in combination with a liv
 ## Kiosk Creation Process
 1. create user named "kiosk"
 2. Install applications for menu:
+* YAD
 * Remmina
 * X2Go
+* XRPA
 * WireGuard
 3. Setup Auto Login
 * Edit lightdm.conf `sudo nano /etc/lightdm/lightdm.conf`
