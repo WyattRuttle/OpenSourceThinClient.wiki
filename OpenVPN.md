@@ -20,3 +20,8 @@ OpenVPN is Full-featured SSL VPN which implements OSI layer 2 or 3 secure networ
 3- Secret key must exist in plaintext from on each VPN peer.
 
 4-Secret Key must be exchanged using a per-existing secure channel.
+
+
+# How to install OpenVPN?
+
+[For Windows](https://openvpn.net/community-downloads/)
