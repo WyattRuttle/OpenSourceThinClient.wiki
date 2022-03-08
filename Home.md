@@ -12,4 +12,5 @@
 * [[Xubuntu core]]
 * [[ Create ISO Image Research ]]
 ## Tools and Testing
+* [Create an ISO with Linux Live](https://github.com/WyattRuttle/OpenSourceThinClient/wiki/Create-an-ISO-with-Linux-Live)
 * [[VMs]]
