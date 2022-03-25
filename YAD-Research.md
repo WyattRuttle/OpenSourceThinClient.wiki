@@ -9,6 +9,3 @@ Comprehensive YAD reference: https://www.systutorials.com/docs/linux/man/1-yad/
 `sudo apt-get update -y`
 
 `sudo apt-get install -y yad`
-
-### Compatibility with thin client
-limited to nonexistent 
