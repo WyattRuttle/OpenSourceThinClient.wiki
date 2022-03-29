@@ -1,5 +1,6 @@
 # Welcome to the OpenSourceThinClient wiki!
 ## [Git Site](https://wyattruttle.github.io/OpenSourceThinClient/)
+## [[Git Site Markdown Page]]
 ## Research
 * [PXE Boot Research](https://github.com/WyattRuttle/OpenSourceThinClient/wiki/PXE-Boot-Research)
 * [[X2Go Research]]
