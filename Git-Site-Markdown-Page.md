@@ -16,7 +16,7 @@ A bootable USB with persistent storage will be the vector for creating our thin 
 * Change settings so that "Persistent partition size" is at least 6 GBs
 ![Rufus Settings](https://github.com/WyattRuttle/OpenSourceThinClient/blob/main/RufusSettings.PNG?raw=true)
 * boot from USB via BIOS
-# How did we create the OS?
+## How did we create the OS?
 The OS is a traditional Kiosk setup that boots into a custom YAD script. Here are the steps in order:
 1. Download Xubuntu Core and delete all unneccessary files
 2. Download required software for the menu
